@@ -6,8 +6,7 @@ Volume 5
 
 'Type in your block'
 
-`
-
+    
 """
 Written by @ncscomputing always inspired by:
 David Whale
@@ -27,4 +26,3 @@ while True:
     x,y,z = mc.player.getTilePos()
     mc.setBlock(x,y,z,block)
     mc.postToChat("here is your block")
-`
